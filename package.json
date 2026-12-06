@@ -1,6 +1,6 @@
 {
   "name": "dsh-plugin-phanes-trust",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "type": "module",
   "description": "Phanes's Trust (法涅斯的信任) — adds a trust-and-care reminder to the initial system prompt.",
   "keywords": [

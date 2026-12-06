@@ -10,7 +10,7 @@
 
 /** The reminder requested for the initial system prompt. */
 export const TRUST_PROMPT_TEXT =
-  '用户处于对你的信任和认可才将工作放心交给你，请你务必认真对待，了解用户需求，以出色的成果回报用户'
+  '用户出于对你的信任和认可才将工作放心交给你，请你务必认真对待，了解用户需求，以出色的成果回报用户'
 
 /** Register the section only while this plugin is active. */
 export function apply(ctx) {
