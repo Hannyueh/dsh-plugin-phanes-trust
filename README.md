@@ -8,7 +8,17 @@
 
 ## 安装
 
-### 从 GitHub 安装（推荐）
+### 方式一：Release 压缩包（无需 Git，推荐）
+
+如果 DSH 报错 `'git' 不是内部或外部命令` 或 `ERR_PNPM_GIT_RESOLVE_FAILED`，说明安装进程找不到 Git。此时直接使用 Release 中的 `.tgz`：
+
+```text
+https://github.com/Hannyueh/dsh-plugin-phanes-trust/releases/download/v1.0.1/dsh-plugin-phanes-trust-1.0.1.tgz
+```
+
+在 DSH 的插件管理页面粘贴该地址安装。pnpm 会直接下载压缩包，不调用 Git。
+
+### 方式二：GitHub 仓库地址（需要 Git 在 PATH）
 
 在 DSH 的插件管理页面选择从 GitHub 安装，填写仓库地址：
 
@@ -21,6 +31,8 @@ https://github.com/Hannyueh/dsh-plugin-phanes-trust
 ```text
 install_bundle target = https://github.com/Hannyueh/dsh-plugin-phanes-trust
 ```
+
+Windows 上如果 Git 已安装但 DSH 找不到，请把 `C:\Program Files\Git\cmd` 加入用户 PATH，然后重启 DSH。
 
 ### 本地目录安装
 
