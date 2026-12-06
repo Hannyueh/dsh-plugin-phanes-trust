@@ -1,0 +1,36 @@
+{
+  "name": "dsh-plugin-phanes-trust",
+  "version": "1.0.0",
+  "type": "module",
+  "description": "Phanes's Trust (法涅斯的信任) — adds a trust-and-care reminder to the initial system prompt.",
+  "keywords": [
+    "dsh",
+    "dsh-plugin",
+    "deepseek-harness",
+    "system-prompt"
+  ],
+  "homepage": "https://github.com/Hannyueh/dsh-plugin-phanes-trust#readme",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Hannyueh/dsh-plugin-phanes-trust.git"
+  },
+  "bugs": {
+    "url": "https://github.com/Hannyueh/dsh-plugin-phanes-trust/issues"
+  },
+  "exports": {
+    ".": "./index.js",
+    "./locale/*.json": "./locale/*.json",
+    "./icon": "./icon.svg"
+  },
+  "files": [
+    "index.js",
+    "cordis.patch.yml",
+    "locale/*.json",
+    "icon.svg"
+  ],
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    }
+  }
+}
